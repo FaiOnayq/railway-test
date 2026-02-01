@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FastAPI UI</title>
+  <link rel="icon" href="data:,">
+
+</head>
+<body>
+  <h1>FastAPI + HTML</h1>
+  <button onclick="callApi()">Call API</button>
+  <p id="result"></p>
+
+  <script>
+    async function callApi() {
+      const res = await fetch('/api');
+      const data = await res.json();
+      document.getElementById('result').innerText = data.message;
+    }
+  </script>
+</body>
+</html>
